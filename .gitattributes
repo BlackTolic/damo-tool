@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+# Ensure JSON and code files use LF
+*.js  text eol=lf
+*.ts  text eol=lf
+*.json text eol=lf
+*.md  text eol=lf
+
+# Keep images and binaries untouched
+*.png binary
+*.jpg binary
+*.gif binary
+*.dll binary
